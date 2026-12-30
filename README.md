@@ -143,7 +143,7 @@ adv_rock_paper_scissors/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/bhavya-1407/rock-paper-scissors-cv.git
+git clone https://github.com/au253032/Rock-Paper-Scissors-Computer-Vision
 ```
 
 **2. Navigate to the project directory**
